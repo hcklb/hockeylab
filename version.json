@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.2.7 TEST BETA",
-  "notes": "- Test nouvel MAJ",
-  "url": "https://raw.githubusercontent.com/ihssane958/hockeylab/main/app-release.apk",
-  "sha256": "0d3c2ea80e7aff26ac58c2450a03e5c76943ebf3ecae11309531713d04fba3f1"
+  "versionCode": 29,
+  "versionName": "1.2.9 BETA",
+  "notes": "Test de l'emission de mis à jour",
+  "url": "https://raw.githubusercontent.com/hcklb/hockeylab/main/app-release.apk",
+  "sha256": "818bab3d51a3cdca98d6afd99ed85f4dc8fede0886e8ebc91e56a2b9574be4d4"
 }
