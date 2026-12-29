@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "1.14 BETA",
-  "notes": "-bilan de saison en PDF  -graphiques de progression et de repartition  -export des seances vers l'agenda  -lien de partage et bouton inviter repares",
+  "versionCode": 34,
+  "versionName": "1.15 BETA",
+  "notes": "-icône H (deux crosses croisées)\n-carte claire des gymnases\n-ajout de nombreux gymnases",
   "url": "https://raw.githubusercontent.com/hcklb/hockeylab/main/app-release.apk",
-  "sha256": "32d27d11864a60ca0066ec32f613509ab1bdb5359ce0184012c4f0d1c187a847"
+  "sha256": "f5cea36600f468b9e52e200f84639f35fa968416ac837410846e764972fd2a39"
 }
