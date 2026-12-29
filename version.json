@@ -1,7 +1,7 @@
 {
   "versionCode": 33,
   "versionName": "1.14 BETA",
-  "notes": "-bilan de saison en PDF (multi-pages)  -graphiques de progression et de répartition  -export des séances vers l'agenda (.ics)  -lien de partage et bouton inviter un coéquipier répares",
+  "notes": "-bilan de saison en PDF  -graphiques de progression et de repartition  -export des seances vers l'agenda  -lien de partage et bouton inviter repares",
   "url": "https://raw.githubusercontent.com/hcklb/hockeylab/main/app-release.apk",
-  "sha256": "d03a61563ba493c01fea8507ec8f9258385345fc4716cca735a1932a1cbaed54"
+  "sha256": "32d27d11864a60ca0066ec32f613509ab1bdb5359ce0184012c4f0d1c187a847"
 }
