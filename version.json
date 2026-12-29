@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "1.3.1 PRE-FINAL",
-  "notes": "-suppression de tout type de paiement              -adaptation des bug de caractères",
+  "versionCode": 33,
+  "versionName": "1.14 BETA",
+  "notes": "-bilan de saison en PDF (multi-pages)  -graphiques de progression et de répartition  -export des séances vers l'agenda (.ics)  -lien de partage et bouton inviter un coéquipier répares",
   "url": "https://raw.githubusercontent.com/hcklb/hockeylab/main/app-release.apk",
   "sha256": "d03a61563ba493c01fea8507ec8f9258385345fc4716cca735a1932a1cbaed54"
 }
