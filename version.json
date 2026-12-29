@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
+  "versionCode": 32,
   "versionName": "1.3.1 PRE-FINAL",
-  "notes": "suppression de tout type de paiment",
+  "notes": "-suppression de tout type de paiement              -adaptation des bug de caractères",
   "url": "https://raw.githubusercontent.com/hcklb/hockeylab/main/app-release.apk",
-  "sha256": "3703c1f94b0e3c0ec7122c5c8ccd195ed53cdbf81f4aa787b324d1f899f54b7f"
+  "sha256": "d03a61563ba493c01fea8507ec8f9258385345fc4716cca735a1932a1cbaed54"
 }
