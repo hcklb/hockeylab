@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hockey Lab — bientôt disponible</title>
-<meta name="description" content="Hockey Lab sort dans quelques jours sur Android, pour tout le monde en même temps.">
+<title>Hockey Lab — télécharger</title>
+<meta name="description" content="Télécharge Hockey Lab, l'application d'entraînement roller hockey, directement en fichier .apk. Gratuit, Android 8 et plus.">
 <link rel="icon" href="hockeylab-icon-512.png">
 <style>
   *{box-sizing:border-box}
@@ -17,12 +17,14 @@
   .tag{text-align:center;color:#8fa0bd;margin:0 0 26px;font-size:.95rem}
   .soon{background:#0A1E40;border:1px solid #16294a;border-left:3px solid #00D47E;
     border-radius:12px;padding:20px 18px}
-  .pill{display:inline-block;background:#00D47E;color:#081831;font-weight:700;
-    font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;
-    padding:4px 10px;border-radius:999px}
-  .soon b{display:block;font-size:1.15rem;margin:12px 0 6px;color:#fff}
+  .soon b{display:block;font-size:1.15rem;margin:0 0 6px;color:#fff}
   .soon p{margin:0;font-size:.92rem;color:#b9c8de}
-  .meta{text-align:center;color:#6f809c;font-size:.82rem;margin:12px 0 30px}
+  .dl{display:block;text-align:center;text-decoration:none;background:#00D47E;
+    color:#081831;font-weight:700;font-size:1.05rem;padding:16px 20px;
+    border-radius:12px;margin:14px 0 8px}
+  .dl:active{background:#00b96d}
+  .dl small{display:block;font-weight:600;font-size:.8rem;opacity:.75;margin-top:2px}
+  .meta{text-align:center;color:#6f809c;font-size:.82rem;margin:10px 0 30px}
   h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.09em;
     color:#7b8ca8;margin:30px 0 14px;font-weight:600}
   .step{display:flex;gap:13px;background:#0A1E40;border:1px solid #16294a;
@@ -36,6 +38,10 @@
   .warn{background:#1e1708;border-left:3px solid #d9932f;padding:14px 16px;
     border-radius:0 8px 8px 0;margin:14px 0;font-size:.9rem;color:#dcc9a8}
   .warn b{color:#f0c37a}
+  .sha{background:#0A1E40;border:1px solid #16294a;border-radius:10px;
+    padding:14px 16px;margin:14px 0;font-size:.78rem;color:#8fa6c4;
+    word-break:break-all;font-family:ui-monospace,Menlo,Consolas,monospace}
+  .note{color:#8fa6c4;font-size:.86rem;margin:0 0 10px}
   .foot{margin-top:38px;padding-top:20px;border-top:1px solid #16294a;
     text-align:center;color:#5c6b83;font-size:.8rem}
   .foot a{color:#7b8ca8}
@@ -45,18 +51,59 @@
 <div class="wrap">
 
   <img class="logo" src="hockeylab-icon-512.png" alt="Hockey Lab">
-  <h1>Pas encore. Mais bientôt.</h1>
+  <h1>Hockey Lab</h1>
   <p class="tag">Application d'entraînement roller hockey</p>
 
   <div class="soon">
-    <span class="pill">Bientôt</span>
-    <b>Dans quelques jours, sur Android</b>
-    <p>Gratuit. Android 8 et plus. Personne ne l'a avant les autres : pas de
-       version d'essai, pas de liste d'attente, pas de testeurs privilégiés.</p>
+    <b>C'est disponible.</b>
+    <p>Gratuit. Android 8 et plus. Pas de compte à créer pour l'installer.</p>
   </div>
-  <p class="meta">Reste à l'affût · cette page sera mise à jour le jour de la sortie</p>
 
-  <h2>Ce que tu pourras y faire</h2>
+  <a class="dl" href="app-release.apk" download>
+    Télécharger l'application
+    <small>Fichier .apk · 13 Mo · version 1.1</small>
+  </a>
+  <p class="meta">Rien ne s'installe tout seul : après le téléchargement, c'est toi
+     qui ouvres le fichier et qui confirmes.</p>
+
+  <h2>Comment l'installer</h2>
+
+  <div class="step">
+    <span class="n">1</span>
+    <div>
+      <p>Appuie sur le bouton vert ci-dessus. Le fichier se télécharge dans ton
+         téléphone.</p>
+      <p class="mini">Si ton téléphone demande où l'enregistrer, laisse le dossier
+         « Téléchargements ».</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <span class="n">2</span>
+    <div>
+      <p>Ouvre le fichier <b>.apk</b> téléchargé. Ouvre tes notifications ou
+         l'application « Fichiers » si tu ne le trouves pas.</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <span class="n">3</span>
+    <div>
+      <p>Android va dire qu'il bloque l'installation, parce que l'application ne
+         vient pas du Play Store. C'est normal.</p>
+      <p class="mini">Appuie sur <b>Paramètres</b>, puis autorise « Installer des
+         applications inconnues » pour ton navigateur ou ton application Fichiers.
+         Reviens en arrière et appuie sur <b>Installer</b>.</p>
+    </div>
+  </div>
+
+  <div class="warn">
+    <b>Ton compte et tes séances restent sur ton téléphone.</b>
+    Une mise à jour s'installe par-dessus l'ancienne version : rien n'est effacé.
+    Ne désinstalle pas l'application avant de mettre à jour.
+  </div>
+
+  <h2>Ce que tu peux y faire</h2>
 
   <div class="step">
     <span class="n">1</span>
@@ -74,32 +121,38 @@
        pas plaisir.</p>
   </div>
 
-  <h2>Comment elle arrivera</h2>
+  <h2>Les mises à jour ensuite</h2>
 
   <div class="step">
     <span class="n">↻</span>
     <div>
-      <p>En fichier <b>.apk</b>, depuis cette page, le jour de la sortie. Pas sur
-         le Play Store : Google demande 25 dollars et 12 testeurs inscrits pendant
-         14 jours avant d'autoriser une application, et je préfère te la donner
-         sans intermédiaire.</p>
-      <p class="mini">L'application vérifie ensuite ses mises à jour elle-même.
-         Rien ne se télécharge sans que tu appuies sur le bouton.</p>
+      <p>L'application vérifie elle-même si une nouvelle version existe, et te
+         propose de la télécharger. <b>Rien ne s'installe sans que tu appuies
+         sur le bouton.</b></p>
+      <p class="mini">Pas sur le Play Store : Google demande 25 dollars et
+         12 testeurs inscrits pendant 14 jours avant d'autoriser une application,
+         et je préfère te la donner sans intermédiaire.</p>
     </div>
   </div>
+
+  <h2>Vérifier que le fichier est le bon</h2>
+
+  <p class="note">Facultatif. Si tu veux être sûr que le fichier n'a pas été
+     modifié en route, son empreinte doit être exactement celle-ci :</p>
+  <div class="sha">1597791162d6d1945f310df3552ec60fb99dd1330fa9d97fe2cd9ea9a75e511a</div>
 
   <h2>Méfie-toi des faux</h2>
 
   <div class="warn">
-    <b>Personne n'a Hockey Lab avant la sortie.</b><br>
+    <b>Le vrai fichier est ici, et nulle part ailleurs.</b><br>
     Si quelqu'un t'envoie un fichier <b>.apk</b> par message en disant que c'est
-    Hockey Lab, c'est un faux. Le vrai fichier ne sera proposé qu'ici.
-    Il n'y a rien à payer, ni ici, ni dans l'application.
+    Hockey Lab, vérifie son empreinte ci-dessus. Si elle ne correspond pas, c'est
+    un faux. Il n'y a rien à payer, ni ici, ni dans l'application.
   </div>
 
   <div class="foot">
     Hockey Lab — application indépendante, distribuée hors du Play Store.<br>
-    <a href="https://github.com/ihssane958/hockeylab">Voir le dépôt</a>
+    <a href="https://github.com/hcklb/hockeylab">Voir le dépôt</a>
   </div>
 
 </div>
