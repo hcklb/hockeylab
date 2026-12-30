@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "1.16 BETA",
-  "notes": "-icône H (deux crosses croisées)\n-carte claire des gymnases\n-ajout de nombreux gymnases\n-géolocalisation \n-stabilité des icones et surbrillances",
+  "versionCode": 36,
+  "versionName": "1.1",
+  "notes": "Optimisation \nPRET pour publication",
   "url": "https://raw.githubusercontent.com/hcklb/hockeylab/main/app-release.apk",
-  "sha256": "4bce333fd360f69b94f7a776086cc7c677376bff69c11db66b66111c5c556b05"
+  "sha256": "bbaeb2fef8710818cf0e261201dab964c572f92b942812df0c3620d62a529a01"
 }
